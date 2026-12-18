@@ -26,15 +26,6 @@ Spark and Delta by day. Claude, MCP and agent tooling by night. Most of what I b
 | [slidesmd](https://github.com/chanukyapekala/slidesmd) | Indexes your PowerPoint decks into one `agents.md` that any AI can query. `pip install slidesmd` |
 | [clipai](https://github.com/chanukyapekala/clipai) | AI text assistant for the terminal. Runs locally on Ollama, no API key. |
 
-## 🧱 Data Engineering
-
-| Project | What it does |
-|---|---|
-| [databricks-infra](https://github.com/chanukyapekala/databricks-infra) | Terraform setup for Databricks Free Edition, plus a 5-week hands-on data engineering course |
-| [spark-with-scala3](https://github.com/chanukyapekala/spark-with-scala3) | Streaming platform with Scala 3, Kafka, Flink and Spark |
-| [ScIceberg](https://github.com/chanukyapekala/ScIceberg) | A Scala-native library for Apache Iceberg |
-| [delta-semantics](https://github.com/chanukyapekala/delta-semantics) | Validate batch vs streaming ingestion contracts for Delta tables |
-
 ---
 
 ## 💡 What I've Learned Lately
